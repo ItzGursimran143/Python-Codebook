@@ -1,6 +1,6 @@
-num1 = float(input("Enter the first number: "))
-num2 = float(input("Enter the second number: "))
+num = int(input("Enter the number: "))
 
-average = (num1+num2)/2
-
-print(f"Average of {num1} and {num2} is : {average}" , end="\n")
+if num % 2 == 0 :
+    print(f"{num} is even number !!")
+else:
+    print(f"{num} is even number !!")
